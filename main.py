@@ -1,2 +1,3 @@
-question = input("You: ")
-print("CatGPT: " + "meow " * len(question))
+while True:
+  question = input("You: ")
+  print("CatGPT: " + "meow " * len(question))
